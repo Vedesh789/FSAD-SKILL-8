@@ -1,0 +1,6 @@
+com/ecommerce/productsearch/controller/ProductController.class
+com/ecommerce/productsearch/entity/Product.class
+com/ecommerce/productsearch/config/ProductDataLoader.class
+com/ecommerce/productsearch/service/ProductService.class
+com/ecommerce/productsearch/repository/ProductRepository.class
+com/ecommerce/productsearch/ProductSearchApplication.class
